@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Energy Checker</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">
+        <i class="fas fa-bolt"></i>
+        <h1>Smart Energy Checker</h1>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Monitor Your Energy Usage</h2>
+      <p>Optimize your energy consumption with intelligent analysis and actionable insights.</p>
+      <i class="fas fa-bolt hero-icon"></i>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Overview Section -->
+    <section class="card" id="overview">
+      <div class="card-header">
+        <i class="fas fa-info-circle"></i>
+        <h2>System Overview</h2>
+      </div>
+      <p>The Energy Checker System helps users monitor and optimize energy usage with explainable outputs and rule-based reasoning. Get personalized recommendations to reduce your carbon footprint.</p>
+    </section>
+
+    <!-- Input Section -->
+    <section class="card" id="input">
+      <div class="card-header">
+        <i class="fas fa-calculator"></i>
+        <h2>Enter Your Energy Data</h2>
+      </div>
+      <form id="energyForm">
+        <div class="form-group">
+          <label for="usage">
+            <i class="fas fa-plug"></i>
+            Monthly Energy Usage (kWh):
+          </label>
+          <input type="number" id="usage" name="usage" required min="0" step="0.01" placeholder="e.g., 350">
+        </div>
+        <button type="submit" class="btn-primary">
+          <i class="fas fa-search"></i>
+          Check Usage
+        </button>
+      </form>
+    </section>
+
+    <!-- Results Section -->
+    <section class="card" id="results">
+      <div class="card-header">
+        <i class="fas fa-chart-bar"></i>
+        <h2>Analysis Results</h2>
+      </div>
+      <div id="output" class="results-output"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 Smart Energy Checker | Future-ready for AI-assisted reasoning</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
